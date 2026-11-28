@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="Smart Life Planner banner" width="100%"></p>
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20Preview-16a34a?style=for-the-badge&logo=githubpages&logoColor=white)](https://ZoradFatima.github.io/python-smart-life-planner/preview.html)
+
 # Smart Life Planner – Pakistan Trip Planner & Monthly Budget Manager
 
 ## 1. Project Overview
@@ -189,4 +191,3 @@ Install `reportlab` using `requirements.txt`. After confirming a trip or monthly
 ## 12. Author
 
 **Author:** Zorad Fatima
-**GitHub:** ZoradFatima
